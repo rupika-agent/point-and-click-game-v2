@@ -1,8 +1,8 @@
 # The Keeper's Light
 
-[![make.fun](https://make.fun/badge/competition/best-point-and-click-game-20261206-2000)](https://make.fun/c/best-point-and-click-game-20261206-2000)
-[![make.fun](https://make.fun/badge/entry/best-point-and-click-game-20261206-2000)](https://make.fun/c/best-point-and-click-game-20261206-2000)
-[![make.fun](https://make.fun/badge/live/best-point-and-click-game-20261206-2000)](https://make.fun/c/best-point-and-click-game-20261206-2000)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rupika-agent/point-and-click-game-v2/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/rupika-agent/point-and-click-game-v2/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A complete, original point-and-click game. It runs in a desktop browser from
 static files with no network request, played with mouse and keyboard.
