@@ -23,7 +23,10 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 function makeReadable(root) {
   // Walk the tree we just wrote and open the permissions up: the grader
   // collects /output as another user, and a 0600 file would be unreadable.
-  const entries = [root];
+  // Never touch root itself: in the grading sandbox /output is owned by
+  // root while we run as uid 65534, so chmod on it throws EPERM. Only
+  // entries *under* root get chmodded (directories 0755, files 0644).
+  const entries = readdirSync(root).map((name) => join(root, name));
   while (entries.length > 0) {
     const path = entries.pop();
     const stat = statSync(path);
